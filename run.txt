@@ -1,0 +1,4 @@
+conda activate ml_env
+
+uvicorn main:app --reload --port 8000
+
